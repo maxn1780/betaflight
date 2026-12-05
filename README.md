@@ -19,8 +19,7 @@ Changes compared to the original firmware:
 SINGLE ETERNAL FILE: the firmware always writes to the file named
 LOG_FILENAME (LOG.TXT by default). If the file does not exist it is
 created; if it exists, data is appended to the end. The firmware never
-creates new files. The only way to start a fresh log is to delete or
-rename LOG.TXT on the card manually.  
+creates new files. 
 For each new flight, you need to delete this file manually so that a new one is created.
 
 NO EEPROM: the file counter and baud rate storage have been removed.
