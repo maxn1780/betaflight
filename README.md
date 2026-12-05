@@ -34,3 +34,6 @@ MAX_IDLE_TIME_MSEC, and once per MAX_TIME_BEFORE_SYNC_MSEC during a
 continuous data stream.
 
 It is strongly recommended to solder a 10–50 μF capacitor to the 3.3 V power line on the Openloger board (after the regulator).
+
+
+In Betaflight you need to change the port speed to 500000 via the command-line interface using the command: serial N(uart-1) rxtx 115200 115200 115200 500000
