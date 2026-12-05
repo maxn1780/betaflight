@@ -37,6 +37,7 @@ It is strongly recommended to solder a 10–50 μF capacitor to the 3.3 V po
 
 
 In Betaflight you need to change the port speed to 500000 via the command-line interface using the command: 
-serial N(uart-1) rxtx 115200 115200 115200 500000
+serial N(uart-1) rxtx 115200 115200 115200 500000  
+
 save
 
