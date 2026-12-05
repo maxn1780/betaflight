@@ -2,7 +2,7 @@
 
 
 
-This modified version of OpenLog. The only available baud rate, which defaults to 500000.
+This modified version of OpenLog(Atmega 328p). The only available baud rate, which defaults to 500000.
 
 You will find a zip file containing the required libraries, the source-code and the compiled hex file on the "releases" page above.
 
