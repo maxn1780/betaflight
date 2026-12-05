@@ -9,7 +9,7 @@ You will find a zip file containing the required libraries, the source-code and 
 You'll need to copy the required libraries to your Arduino IDE's library path in order to build this from source. 
 Copy the inner libs/SdFat and libs/SerialPort folders to your libraries folder directly.
 
-To flash the firmware to the OpenLog, you can use an FTDI programmer like the FTDI Basic Breakout along with some way of switching the Tx and Rx pins over (since the OpenLog has them switched) like the FTDI crossover .
+To flash the firmware to the OpenLog, you can use an FTDI programmer or USBasp
 
 
 
