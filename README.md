@@ -7,7 +7,7 @@ creates new files. The only way to start a fresh log is to delete or
 rename LOG.TXT on the card manually.
 
 NO EEPROM: the file counter and baud rate storage have been removed.
-The serial speed is set by the LOG_BAUD constant below, at compile time.
+The serial speed is set by the LOG_BAUD constant below, at compile time(default is 500000).
 
 NO CONFIG.TXT: config file reading and writing have been removed.
 
