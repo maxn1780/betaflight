@@ -18,4 +18,4 @@ the buffer is flushed to the card when idle for longer than
 MAX_IDLE_TIME_MSEC, and once per MAX_TIME_BEFORE_SYNC_MSEC during a
 continuous data stream.
 
-It is strongly recommended to solder a 10–50 μF capacitor to the 3.3 V power line on the opentloger board (after the regulator).
+It is strongly recommended to solder a 10–50 μF capacitor to the 3.3 V power line on the Openloger board (after the regulator).
